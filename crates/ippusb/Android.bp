@@ -34,5 +34,6 @@ rust_library {
         "//apex_available:anyapex",
     ],
     vendor_available: true,
+    recovery_available: true,
     min_sdk_version: "29",
 }

@@ -1,0 +1,113 @@
+From 4e8ae2c2731d5312540b77c8df8104313e5482e0 Mon Sep 17 00:00:00 2001
+Message-ID: <4e8ae2c2731d5312540b77c8df8104313e5482e0.1795552533.git.DF.SJbbba5@gmail.com>
+From: BrightTwikling <DF.SJbbba5@gmail.com>
+Date: Tue, 24 Nov 2026 21:10:56 +0900
+Subject: [PATCH] crates: Add recovery_available
+
+Signed-off-by: BrightTwikling <DF.SJbbba5@gmail.com>
+---
+ crates/anyhow/Android.bp                  | 1 +
+ crates/bytes/Android.bp                   | 1 +
+ crates/foldhash/Android.bp                | 1 +
+ crates/memmap2/Android.bp                 | 1 +
+ crates/protobuf-support/Android.bp        | 1 +
+ crates/protobuf/Android.bp                | 1 +
+ crates/thiserror/Android.bp               | 1 +
+ extra_versions/crates/protobuf/Android.bp | 1 +
+ 8 files changed, 8 insertions(+)
+
+diff --git a/crates/anyhow/Android.bp b/crates/anyhow/Android.bp
+index f71e898e3..aec3434e7 100644
+--- a/crates/anyhow/Android.bp
++++ b/crates/anyhow/Android.bp
+@@ -354,5 +354,6 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+diff --git a/crates/bytes/Android.bp b/crates/bytes/Android.bp
+index 924d6c00f..2a94ebd0d 100644
+--- a/crates/bytes/Android.bp
++++ b/crates/bytes/Android.bp
+@@ -397,5 +397,6 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+diff --git a/crates/foldhash/Android.bp b/crates/foldhash/Android.bp
+index 17257459c..9cda87618 100644
+--- a/crates/foldhash/Android.bp
++++ b/crates/foldhash/Android.bp
+@@ -36,5 +36,6 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+diff --git a/crates/memmap2/Android.bp b/crates/memmap2/Android.bp
+index 4d0cdc2d3..03f2a1322 100644
+--- a/crates/memmap2/Android.bp
++++ b/crates/memmap2/Android.bp
+@@ -33,6 +33,7 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+ 
+diff --git a/crates/protobuf-support/Android.bp b/crates/protobuf-support/Android.bp
+index ed7e74a8c..840532a1b 100644
+--- a/crates/protobuf-support/Android.bp
++++ b/crates/protobuf-support/Android.bp
+@@ -33,6 +33,7 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+ 
+diff --git a/crates/protobuf/Android.bp b/crates/protobuf/Android.bp
+index d777f5a2f..8dbe6f5af 100644
+--- a/crates/protobuf/Android.bp
++++ b/crates/protobuf/Android.bp
+@@ -47,5 +47,6 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+diff --git a/crates/thiserror/Android.bp b/crates/thiserror/Android.bp
+index 3219288d7..1d44fbc2a 100644
+--- a/crates/thiserror/Android.bp
++++ b/crates/thiserror/Android.bp
+@@ -34,6 +34,7 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+ 
+diff --git a/extra_versions/crates/protobuf/Android.bp b/extra_versions/crates/protobuf/Android.bp
+index 69d0c9b09..1df60af82 100644
+--- a/extra_versions/crates/protobuf/Android.bp
++++ b/extra_versions/crates/protobuf/Android.bp
+@@ -39,6 +39,7 @@ rust_library {
+     ],
+     product_available: true,
+     vendor_available: true,
++    recovery_available: true,
+     min_sdk_version: "29",
+ }
+ 
+-- 
+2.56.1
+

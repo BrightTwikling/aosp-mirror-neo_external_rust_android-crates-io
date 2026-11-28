@@ -41,6 +41,7 @@ rust_library {
     ],
     product_available: true,
     vendor_available: true,
+    recovery_available: true,
     min_sdk_version: "29",
     shared_libs: [
         "libgrpc++",
@@ -62,6 +63,7 @@ cc_defaults {
     ],
     product_available: true,
     vendor_available: true,
+    recovery_available: true,
     min_sdk_version: "29",
 }
 
@@ -74,6 +76,7 @@ cc_library {
 
 rust_bindgen {
     name: "libgrpc_bindgen",
+    recovery_available: true,
     defaults: ["libgrpcio_sys_defaults"],
     host_supported: true,
     wrapper_src: "android/bindgen_wrapper.hpp",

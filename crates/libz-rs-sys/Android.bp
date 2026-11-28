@@ -33,6 +33,7 @@ rust_library {
     ],
     product_available: true,
     vendor_available: true,
+    recovery_available: true,
     min_sdk_version: "26",
     sdk_version: "26",
 }
@@ -59,5 +60,6 @@ rust_ffi {
     ],
     product_available: true,
     vendor_available: true,
+    recovery_available: true,
     min_sdk_version: "29",
 }
